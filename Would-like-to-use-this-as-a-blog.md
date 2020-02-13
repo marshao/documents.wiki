@@ -1,1 +1,1 @@
-I would like to use this wiki as a blog.
+1. I would like to use this wiki as a blog.
