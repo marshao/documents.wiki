@@ -1,0 +1,1 @@
+I would like to use this wiki as a blog.
